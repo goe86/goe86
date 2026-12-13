@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @goe86
-- 👀 I’m interested in Web Development.
-- 🌱 I’m currently learning to become a Full-Stack Web Developer.
+- 👀 I’m interested in CyberSecurity.
 - 📫 You can Always reach me at: georgegamil1986@hotmail.com 
 
 
